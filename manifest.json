@@ -1,0 +1,14 @@
+{
+  "name": "Brazil City Roleplay",
+  "short_name": "Brazil City",
+  "start_url": "/brazil-city-roleplay/",
+  "scope": "/brazil-city-roleplay/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/brazil-city-roleplay/Picsart_26-12-26_22-33-12-774.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
